@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+user_data/forward/
+user_data/*.sqlite*
+user_data/logs/
+user_data/backtest_results/
+.DS_Store
